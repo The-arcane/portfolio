@@ -37,6 +37,7 @@ const Contact = () => (
           <a
             data-testid="contact-resume-button"
             href={PROFILE.resume}
+            download="Raunaq_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-acid text-void font-mono text-xs font-bold tracking-widest px-6 py-3 hover:bg-bone transition-colors"
