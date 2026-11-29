@@ -7,7 +7,7 @@ export const PROFILE = {
   phone: "+91 88269 07327",
   phoneHref: "tel:+918826907327",
   location: "NEW DELHI, IN — 28.61°N 77.20°E",
-  resume: "/assets/resume.pdf",
+  resume: "/assets/Raunaq_Resume.pdf",
   avatar: "/assets/profile-pic.jpeg",
   socials: [
     { label: "LINKEDIN", href: "https://www.linkedin.com/in/raunaq-adlakha/" },
