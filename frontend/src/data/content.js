@@ -12,6 +12,7 @@ export const PROFILE = {
   socials: [
     { label: "LINKEDIN", href: "https://www.linkedin.com/in/raunaq-adlakha/" },
     { label: "GITHUB", href: "https://github.com/The-arcane" },
+    { label: "X", href: "https://x.com/RaunaqAdlakha" },
     { label: "EMAIL", href: "mailto:raunaq.works@gmail.com" },
   ],
 };
