@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next';
 
-const siteUrl = 'https://raunaq-adlakha.vercel.app';
+const siteUrl = 'https://raunaq.dev';
 
 export default function robots(): MetadataRoute.Robots {
   return {

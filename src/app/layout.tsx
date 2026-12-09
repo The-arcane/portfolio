@@ -15,7 +15,7 @@ const roboto = Roboto({
   variable: '--font-roboto',
 });
 
-const siteUrl = "https://raunaq-adlakha.vercel.app";
+const siteUrl = "https://raunaq.dev";
 const siteTitle = "Raunaq Adlakha | Full-Stack Developer, Founder & AI Builder";
 const siteDescription =
   "Portfolio of Raunaq Adlakha, a full-stack software developer, founder, and technology leader building scalable web products, AI-powered systems, event platforms, automation workflows, and business software.";
