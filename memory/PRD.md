@@ -1,7 +1,7 @@
 # PRD — Raunaq Adlakha Portfolio v2.0 ("VOID//SIGNAL")
 
 ## Original Problem Statement
-User's existing portfolio (raunaq-adlakha.vercel.app) ko inspect karke usi data se ek bilkul naya, "crazy techy", award-level portfolio banana tha — mobile + desktop dono friendly, jo dekhne wale ki aankhein khuli chhod de.
+User's existing portfolio (raunaq.dev) ko inspect karke usi data se ek bilkul naya, "crazy techy", award-level portfolio banana tha — mobile + desktop dono friendly, jo dekhne wale ki aankhein khuli chhod de.
 
 ## User Persona
 - Raunaq Adlakha — Full-Stack Developer, Founder (SparkEdge Innovations), AI Automation builder, society President (QuantaLoop), hackathon mentor. Delhi, BCA @ BVIMR (2024–27).

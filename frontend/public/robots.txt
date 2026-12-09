@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://raunaq-adlakha.vercel.app/sitemap.xml
+Sitemap: https://raunaq.dev/sitemap.xml
