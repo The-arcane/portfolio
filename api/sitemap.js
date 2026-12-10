@@ -29,6 +29,7 @@ module.exports = (req, res) => {
     if (url.username || url.password || url.pathname !== "/") {
       throw new Error("Invalid host");
     }
+    url.hostname = url.hostname.replace(/^www\./, "");
     origin = url.origin;
   } catch {
     res.statusCode = 400;
