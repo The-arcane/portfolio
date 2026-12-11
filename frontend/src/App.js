@@ -15,6 +15,7 @@ import Skills from "@/components/Skills";
 import Credentials from "@/components/Credentials";
 import Contact from "@/components/Contact";
 import ProjectDetail from "@/components/ProjectDetail";
+import Canonical from "@/components/Canonical";
 
 function Home() {
   const [loading, setLoading] = useState(true);
@@ -58,7 +59,7 @@ function Home() {
 }
 
 function App() {
-  return <BrowserRouter><Cursor /><Routes><Route path="/" element={<Home />} /><Route path="/projects/:slug" element={<ProjectDetail />} /></Routes></BrowserRouter>;
+  return <BrowserRouter><Canonical /><Cursor /><Routes><Route path="/" element={<Home />} /><Route path="/projects/:slug" element={<ProjectDetail />} /></Routes></BrowserRouter>;
 }
 
 export default App;
