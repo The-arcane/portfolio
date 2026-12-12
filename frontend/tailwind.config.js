@@ -18,7 +18,7 @@ module.exports = {
         ink: '#0a0a0a',
         bone: '#e8e6df',
         acid: '#c8ff2e',
-        dim: '#7a7a72',
+        dim: '#8c8c82',
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',
         card: {

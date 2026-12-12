@@ -55,7 +55,7 @@ const Contact = () => (
       </Reveal>
     </div>
 
-    <div className="relative z-10 mt-16">
+    <footer className="relative z-10 mt-16">
       <div className="flex flex-wrap gap-x-8 gap-y-3 border-t border-white/10 pt-6">
         {PROFILE.socials.map((s) => (
           <a
@@ -76,7 +76,7 @@ const Contact = () => (
         <span>{PROFILE.location}</span>
         <span className="text-acid">DESIGNED TO BE REMEMBERED.</span>
       </div>
-    </div>
+    </footer>
   </section>
 );
 

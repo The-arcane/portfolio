@@ -7,16 +7,16 @@ const Preloader = ({ onDone }) => {
   useEffect(() => {
     const id = setInterval(() => {
       setN((v) => {
-        const nv = v + Math.floor(Math.random() * 9) + 4;
+        const nv = v + Math.floor(Math.random() * 14) + 10;
         return nv >= 100 ? 100 : nv;
       });
-    }, 64);
+    }, 45);
     return () => clearInterval(id);
   }, []);
 
   useEffect(() => {
     if (n === 100) {
-      const t = setTimeout(onDone, 550);
+      const t = setTimeout(onDone, 280);
       return () => clearTimeout(t);
     }
   }, [n, onDone]);

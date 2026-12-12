@@ -3,6 +3,7 @@ import { motion, useMotionValue, useSpring } from "framer-motion";
 
 const Cursor = () => {
   const [enabled, setEnabled] = useState(false);
+  const [visible, setVisible] = useState(false);
   const [hovering, setHovering] = useState(false);
   const x = useMotionValue(-100);
   const y = useMotionValue(-100);
@@ -12,17 +13,20 @@ const Cursor = () => {
   useEffect(() => {
     if (window.matchMedia("(hover: none), (pointer: coarse)").matches) return;
     setEnabled(true);
-    const move = (e) => { x.set(e.clientX); y.set(e.clientY); };
+    const move = (e) => { setVisible(true); x.set(e.clientX); y.set(e.clientY); };
     const over = (e) => setHovering(!!e.target.closest("a, button, [data-hover]"));
+    const leave = () => setVisible(false);
     window.addEventListener("mousemove", move);
     window.addEventListener("mouseover", over);
+    document.documentElement.addEventListener("mouseleave", leave);
     return () => {
       window.removeEventListener("mousemove", move);
       window.removeEventListener("mouseover", over);
+      document.documentElement.removeEventListener("mouseleave", leave);
     };
   }, [x, y]);
 
-  if (!enabled) return null;
+  if (!enabled || !visible) return null;
 
   return (
     <>

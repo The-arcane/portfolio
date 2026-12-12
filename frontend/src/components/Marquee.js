@@ -2,8 +2,8 @@ import { useRef } from "react";
 import { motion, useScroll, useVelocity, useSpring, useTransform, useMotionValue, useAnimationFrame } from "framer-motion";
 
 const ITEMS = [
-  "FULL-STACK", "FOUNDER", "AI SYSTEMS", "AUTOMATION",
-  "NEXT.JS", "LLM PIPELINES", "N8N", "SYSTEM DESIGN",
+  "FULL-STACK", "APPLIED AI", "FOUNDER", "DJANGO",
+  "NEXT.JS", "REACT NATIVE", "LLM AGENTS", "N8N", "POSTGRESQL", "REDIS",
 ];
 
 const wrap = (min, max, v) => {

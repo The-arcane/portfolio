@@ -10,7 +10,7 @@ const Credentials = () => (
       <div>
         <Reveal>
           <span className="font-mono text-[10px] tracking-[0.25em] text-acid flex items-center gap-2 mb-6">
-            <Trophy size={12} /> ACHIEVEMENTS
+            <Trophy size={12} /> HACKATHON ACHIEVEMENTS
           </span>
         </Reveal>
         {ACHIEVEMENTS.map((a, i) => (
@@ -26,7 +26,7 @@ const Credentials = () => (
       <div>
         <Reveal>
           <span className="font-mono text-[10px] tracking-[0.25em] text-acid flex items-center gap-2 mb-6">
-            <BadgeCheck size={12} /> CERTIFICATIONS — GOOGLE CLOUD
+            <BadgeCheck size={12} /> GOOGLE CLOUD SKILL BADGES (5) · APR — MAY 2025
           </span>
         </Reveal>
         <div className="border border-white/10 bg-ink p-6 md:p-8">
@@ -41,7 +41,7 @@ const Credentials = () => (
         </div>
         <Reveal delay={0.2}>
           <p className="font-mono text-[10px] text-dim mt-5 leading-relaxed">
-            // plus hands-on production experience with Vertex AI, Gemini API & LLM-powered systems
+            // plus production experience with Gemini, OpenAI, Anthropic, Vertex AI &amp; LLM agents
           </p>
         </Reveal>
       </div>

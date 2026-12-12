@@ -22,9 +22,10 @@ const fade = {
 
 const BOOT = "> boot raunaq.exe --stack=full --mode=founder --ai=enabled";
 
-const Typing = () => {
+const Typing = ({ ready }) => {
   const [out, setOut] = useState("");
   useEffect(() => {
+    if (!ready) return;
     let i = 0;
     let id;
     const start = setTimeout(() => {
@@ -32,10 +33,10 @@ const Typing = () => {
         i += 1;
         setOut(BOOT.slice(0, i));
         if (i >= BOOT.length) clearInterval(id);
-      }, 26);
-    }, 1400);
+      }, 24);
+    }, 250);
     return () => { clearTimeout(start); if (id) clearInterval(id); };
-  }, []);
+  }, [ready]);
   return (
     <span className="font-mono text-[11px] md:text-xs text-acid">
       {out}
@@ -45,21 +46,28 @@ const Typing = () => {
 };
 
 const OrbitBadge = () => (
-  <div data-hover className="relative w-28 h-28 md:w-36 md:h-36">
-    <svg viewBox="0 0 100 100" className="w-full h-full spin-slow">
+  <button
+    type="button"
+    onClick={(e) => scrollTo(e, "#about")}
+    aria-label="Scroll to manifesto section"
+    data-hover
+    className="relative w-28 h-28 md:w-36 md:h-36 block focus:outline-none"
+  >
+    <svg viewBox="0 0 100 100" aria-hidden="true" className="w-full h-full spin-slow">
       <defs>
         <path id="circ" d="M 50,50 m -38,0 a 38,38 0 1,1 76,0 a 38,38 0 1,1 -76,0" fill="none" />
       </defs>
       <text className="fill-acid" style={{ fontSize: "7.6px", fontFamily: "JetBrains Mono", letterSpacing: "0.16em" }}>
-        <textPath href="#circ">OPEN TO WORK • FOUNDER • AI BUILDER • SHIPS FAST •</textPath>
+        <textPath href="#circ">OPEN TO WORK • FOUNDER • APPLIED AI • SHIPS FAST •</textPath>
       </text>
     </svg>
     <ArrowDown className="absolute inset-0 m-auto w-5 h-5 text-bone" />
-  </div>
+  </button>
 );
 
 const KineticLine = ({ text, anim, delay = 0, className = "", glitch = false }) => (
   <span
+    aria-hidden="true"
     className={`block overflow-hidden pb-1 relative text-[12.5vw] sm:text-[13.5vw] md:text-[11.5vw] ${glitch ? "glitch" : ""} ${className}`}
     data-text={glitch ? text : undefined}
     data-hover
@@ -133,6 +141,9 @@ const Hero = ({ ready }) => {
           </motion.p>
 
           <h1 className="font-display font-black tracking-tight leading-[0.88]">
+            <span className="sr-only">
+              Raunaq Adlakha — Software Developer, Applied AI &amp; Full-Stack Engineer
+            </span>
             <KineticLine text={PROFILE.first} anim={anim} delay={0.1} className="text-bone" glitch />
             <KineticLine text={PROFILE.last} anim={anim} delay={0.4} className="text-stroke-acid fill-hover" />
           </h1>
@@ -140,7 +151,7 @@ const Hero = ({ ready }) => {
           <div className="mt-8 md:mt-10 flex flex-col md:flex-row md:items-end justify-between gap-8">
             <motion.div variants={fade} custom={3} initial="hidden" animate={anim} className="max-w-md">
               <p className="font-mono text-xs md:text-sm text-bone/70 leading-relaxed">
-                Founder of SparkEdge Innovations. I turn ambitious ideas into scalable products — AI systems, automation pipelines and full-stack platforms that ship.
+                {PROFILE.headline}
               </p>
               <div className="flex flex-wrap gap-4 mt-6">
                 <Magnetic>
@@ -178,9 +189,9 @@ const Hero = ({ ready }) => {
         </div>
 
         <div className="flex items-center justify-between gap-6">
-          <Typing />
+          <Typing ready={ready} />
           <motion.span variants={fade} custom={5} initial="hidden" animate={anim} className="hidden lg:block font-mono text-[10px] text-dim tracking-[0.18em]">
-            REACT · NEXT.JS · NODE · TYPESCRIPT · POSTGRESQL · GEMINI · N8N
+            PYTHON · TYPESCRIPT · REACT · NEXT.JS · DJANGO · POSTGRESQL · REDIS · N8N
           </motion.span>
         </div>
       </motion.div>

@@ -1,45 +1,24 @@
+const ORIGIN = "https://www.raunaqadlakha.com";
+const LASTMOD = "2026-12-13";
+
 const paths = [
-  "/",
-  "/projects/prestige-school-mobile",
-  "/projects/prestige-school-web",
-  "/projects/success-arrow-tracker",
-  "/projects/qrblaze-certifrenzy",
-  "/projects/uhi-care",
-  "/projects/slotic",
-  "/projects/artbling",
-  "/projects/medibot",
+  { path: "/", priority: "1.0", changefreq: "weekly" },
+  { path: "/projects/prestige-school-mobile", priority: "0.9", changefreq: "monthly" },
+  { path: "/projects/prestige-school-web", priority: "0.8", changefreq: "monthly" },
+  { path: "/projects/slotic", priority: "0.9", changefreq: "monthly" },
+  { path: "/projects/artbling", priority: "0.9", changefreq: "monthly" },
+  { path: "/projects/qrblaze-certifrenzy", priority: "0.9", changefreq: "monthly" },
+  { path: "/projects/success-arrow-tracker", priority: "0.8", changefreq: "monthly" },
+  { path: "/projects/uhi-care", priority: "0.8", changefreq: "monthly" },
+  { path: "/projects/medibot", priority: "0.8", changefreq: "monthly" },
+  { path: "/projects/campusos", priority: "0.8", changefreq: "monthly" },
 ];
 
 module.exports = (req, res) => {
-  const host = req.headers.host;
-  const forwardedProtocol = req.headers["x-forwarded-proto"];
-  const protocol = typeof forwardedProtocol === "string"
-    ? forwardedProtocol.split(",")[0].trim()
-    : "https";
-
-  if (!host || !["http", "https"].includes(protocol)) {
-    res.statusCode = 400;
-    res.end("Invalid request host");
-    return;
-  }
-
-  let origin;
-  try {
-    const url = new URL(`${protocol}://${host}`);
-    if (url.username || url.password || url.pathname !== "/") {
-      throw new Error("Invalid host");
-    }
-    origin = url.origin;
-  } catch {
-    res.statusCode = 400;
-    res.end("Invalid request host");
-    return;
-  }
-
-  const urls = paths.map((path) => {
-    const priority = path === "/" ? "1.0" : "0.8";
-    return `  <url>\n    <loc>${origin}${path}</loc>\n    <changefreq>monthly</changefreq>\n    <priority>${priority}</priority>\n  </url>`;
-  });
+  const urls = paths.map(
+    ({ path, priority, changefreq }) =>
+      `  <url>\n    <loc>${ORIGIN}${path}</loc>\n    <lastmod>${LASTMOD}</lastmod>\n    <changefreq>${changefreq}</changefreq>\n    <priority>${priority}</priority>\n  </url>`,
+  );
 
   res.setHeader("Content-Type", "application/xml; charset=utf-8");
   res.setHeader("Cache-Control", "public, max-age=0, s-maxage=3600");

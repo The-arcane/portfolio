@@ -2,11 +2,13 @@ export const PROFILE = {
   first: "RAUNAQ",
   last: "ADLAKHA",
   name: "Raunaq Adlakha",
-  role: "FULL-STACK DEVELOPER · FOUNDER · AI BUILDER",
+  role: "SOFTWARE DEVELOPER · APPLIED AI & FULL-STACK · FOUNDER",
+  headline:
+    "BCA student, full-stack developer and founder of SparkEdge Innovations — building production web, mobile and AI applications for healthcare, retail and education clients.",
   email: "raunaq.works@gmail.com",
   phone: "+91 88269 07327",
   phoneHref: "tel:+918826907327",
-  location: "NEW DELHI, IN — 28.61°N 77.20°E",
+  location: "DELHI, IN — 28.61°N 77.20°E",
   resume: "/assets/Raunaq_Resume.pdf",
   avatar: "/assets/profile-pic.jpeg",
   socials: [
@@ -21,49 +23,64 @@ export const CHAPTERS = [
   {
     num: "01",
     title: "I BUILD PRODUCTS, NOT DEMOS",
-    body: "Full-stack developer shipping end-to-end systems — database architecture to pixel-level UI. React, Next.js, Node.js, TypeScript, PostgreSQL. Ambitious ideas go in, scalable products come out.",
+    body: "Full-stack engineer shipping production web and mobile applications end to end — REST APIs, PostgreSQL and Redis data layers, Docker & VPS deployments, and crisp React, Next.js and React Native interfaces.",
   },
   {
     num: "02",
-    title: "I FOUND COMPANIES",
-    body: "Founded SparkEdge Innovations — a studio delivering custom web, mobile and AI-powered software for 5+ clients across industries. Agile execution owned from first requirement to production deployment.",
+    title: "I FOUND & SHIP FOR CLIENTS",
+    body: "Founder of SparkEdge Innovations, delivering production web, mobile and AI software for 5+ clients across healthcare, retail and education — including Prestige Junior School, Slotic and Artbling.",
   },
   {
     num: "03",
-    title: "I AUTOMATE EVERYTHING",
-    body: "AI-powered systems built on Google Gemini, Vertex AI, n8n and LLM pipelines. Event platforms, certificate automation, multi-agent Slack bots — workflows that keep running while I sleep.",
+    title: "I ENGINEER APPLIED AI SYSTEMS",
+    body: "Building AI-powered assistants that combine conversational memory, live business data and validated backend workflows across Gemini, OpenAI, Anthropic, Django, n8n, WhatsApp Business API and Shopify API.",
   },
   {
     num: "04",
     title: "I LEAD COMMUNITIES",
-    body: "President & founder of QuantaLoop Technical Society — 50+ members strong. Hackathon mentor for 100+ competing teams. Core member of Nexel Incubation Cell. Ecosystems, not just code.",
+    body: "President of Nexel Incubation Cell and Founder & President of QuantaLoop Technical Society (50+ members) at BVIMR. Mentored 100+ hackathon teams on architecture, UI/UX and technical execution.",
   },
 ];
 
 export const STATS = [
   { n: "05+", label: "CLIENTS SHIPPED" },
+  { n: "1000+", label: "EVENT ATTENDEES" },
   { n: "100+", label: "TEAMS MENTORED" },
-  { n: "50+", label: "SOCIETY MEMBERS" },
 ];
 
 export const EXPERIENCE = [
   {
     role: "Founder",
-    org: "SparkEdge Innovations",
-    period: "DEC 2025 — NOW",
+    org: "SparkEdge Innovations — Delhi / Noida",
+    period: "DEC 2025 — PRESENT",
     points: [
-      "Technology startup delivering custom web, mobile & AI-powered software for 5+ clients across diverse industries.",
-      "Orchestrated end-to-end execution of 5+ projects — requirements, development, deployment, client support.",
+      "Delivered production web, mobile and AI products for 5+ clients to date, including Slotic, Artbling and Prestige Junior School.",
+      "Own requirements, full-stack architecture, deployment and ongoing client support across healthcare, retail and education.",
     ],
   },
   {
     role: "Tech Intern & Project Lead",
-    org: "Innowise — Client: Picklebugs (co-founded by Virender Sehwag)",
+    org: "Innowise (Picklebugs) — Gurugram",
     period: "JUL 2025 — DEC 2025",
     points: [
-      "Engineered the complete Picklebugs platform: customer-facing systems, admin portals, database infrastructure across 5+ business verticals.",
-      "Industry-specific systems for hospitality, residences, education & sports courts with RBAC and unit-tested modules.",
-      "Designed AI-powered n8n workflows, owning the lifecycle from requirements to production.",
+      "Built user interfaces, role-based admin portals and database infrastructure across 5+ business verticals.",
+      "Designed and deployed AI-powered n8n workflows from requirements to production.",
+    ],
+  },
+  {
+    role: "President",
+    org: "Nexel Incubation Cell — BVIMR",
+    period: "SEP 2026 — PRESENT",
+    points: [
+      "Founding member since Apr 2025; lead campus incubation, entrepreneurship and student startup initiatives.",
+    ],
+  },
+  {
+    role: "Founder & President",
+    org: "QuantaLoop Technical Society — BVIMR",
+    period: "JUL 2025 — PRESENT",
+    points: [
+      "Lead a 50+ member technical society through hands-on workshops, coding competitions and collaborative builds.",
     ],
   },
   {
@@ -71,115 +88,101 @@ export const EXPERIENCE = [
     org: "Build-A-Thon",
     period: "SEP 2025",
     points: [
-      "Guided 100+ competing teams on system architecture, technical execution and collaborative problem-solving under time pressure.",
-    ],
-  },
-  {
-    role: "President & Founder",
-    org: "QuantaLoop Technical Society — BVIMR",
-    period: "2025 — NOW",
-    points: [
-      "Founded and lead QuantaLoop for 50+ members — workshops, coding competitions, hackathons and team collaboration.",
-    ],
-  },
-  {
-    role: "Core Member",
-    org: "Nexel — Incubation Cell",
-    period: "2025 — NOW",
-    points: [
-      "Founding member building the cell from scratch — investor outreach, mentor networks, event formats and partnerships for student-led innovation.",
+      "Mentored 100+ competing teams on system architecture, UI/UX and technical execution under tight deadlines.",
     ],
   },
 ];
 
 export const EDUCATION = [
   {
-    title: "Bachelor of Computer Application (BCA)",
-    org: "Bharati Vidyapeeth Institute of Management & Research, Delhi",
-    period: "2024 — 2027",
-    note: "GPA 8.85 / 10.0 — programming, web dev, system design, AI, product-focused engineering.",
-  },
-  {
-    title: "Senior Secondary — Science (Non-Medical)",
-    org: "DL DAV Model School, Pitampura",
-    period: "COMPLETED",
-    note: "",
-  },
-];
-
-export const PROJECTS = [
-  {
-    id: "P.01",
-    title: "QRBlaze & CertiFrenzy: Event Management Automation",
-    blurb: "Complete event platform — registration, QR-pass generation, automated email delivery, real-time check-ins, attendance tracking, coordinator management, feedback and QR-verified certificates. Powered by QRBlaze & CertiFrenzy.",
-    tags: ["NEXT.JS", "REACT", "TYPESCRIPT", "NODE.JS", "AUTOMATION"],
-    img: "/assets/event.png",
-    link: null,
-  },
-  {
-    id: "P.02",
-    title: "UHI Care: Open Healthcare Platform",
-    blurb: "Open healthcare platform with WebRTC video consultations, AI-powered scheduling, prescription generation, secure auth, payments and automated notifications for 500+ users.",
-    tags: ["REACT", "NODE.JS", "SUPABASE", "WEBRTC", "AI"],
-    img: "/assets/main.png",
-    link: "https://uhi-main.netlify.app/",
-  },
-  {
-    id: "P.03",
-    title: "MediBot — AI Wellness Assistant",
-    blurb: "Conversational AI on the Gemini API — personalized health guidance, Ayurvedic remedies, fitness routines, appointment booking and medication reminders.",
-    tags: ["REACT", "NODE.JS", "GEMINI API", "NLP"],
-    img: "/assets/med.png",
-    link: "https://healthbot-uhi.netlify.app/",
-  },
-  {
-    id: "P.04",
-    title: "Slack AI Agent Builder",
-    blurb: "Multi-agent AI workflow generation platform — turns conversational requirements into production-ready n8n automation blueprints with contextual memory and validation.",
-    tags: ["N8N", "OPENAI", "GROQ", "SLACK", "AI AGENTS"],
-    img: "/assets/slack-bot.png",
-    link: null,
-  },
-  {
-    id: "P.05",
-    title: "Rajasthan Tourism — Virtual Heritage Tour",
-    blurb: "Virtual tours of iconic destinations, photo galleries and integrated booking for attractions and experiences across Rajasthan.",
-    tags: ["TRAVEL", "VIRTUAL TOUR", "BOOKING"],
-    img: "/assets/rajasthan.png",
-    link: "https://rajasthann.netlify.app/",
-  },
-  {
-    id: "P.06",
-    title: "TechGear — Gadgets & Accessories Hub",
-    blurb: "E-commerce platform for peripherals and tech gadgets — browse, compare, purchase, with secure admin controls and real-time inventory.",
-    tags: ["E-COMMERCE", "FULL-STACK", "ADMIN PORTAL"],
-    img: "/assets/techgear.png",
-    link: "https://techgear2.netlify.app/",
+    title: "Bachelor of Computer Applications (BCA)",
+    org: "Bharati Vidyapeeth Institute of Management and Research (BVIMR), Delhi",
+    period: "JUL 2024 — EXPECTED JUN 2027",
+    note: "Full-stack software engineering, applied AI, databases, and student entrepreneurship leadership.",
   },
 ];
 
 export const SKILLS = [
-  { label: "LANGUAGES", items: ["JavaScript", "TypeScript", "Python", "SQL", "HTML/CSS"] },
-  { label: "FRAMEWORKS", items: ["React.js", "Next.js", "Node.js", "Express.js", "TailwindCSS"] },
-  { label: "DATABASES", items: ["PostgreSQL", "NoSQL", "Database Design"] },
-  { label: "CLOUD & AI", items: ["Google Cloud", "Vertex AI", "Gemini API"] },
-  { label: "TOOLS", items: ["n8n", "REST APIs", "Git", "Docker", "CI/CD"] },
-  { label: "PRACTICE", items: ["Agile", "Scrum", "SDLC", "Unit Testing", "Leadership"] },
+  {
+    label: "LANGUAGES",
+    items: ["Python", "JavaScript", "TypeScript", "SQL", "Java", "C#"],
+  },
+  {
+    label: "FULL-STACK",
+    items: [
+      "React.js",
+      "Next.js",
+      "Tailwind CSS",
+      "React Native",
+      "Expo",
+      "Node.js",
+      "Express.js",
+      "Django",
+      "REST APIs",
+    ],
+  },
+  {
+    label: "DATA",
+    items: ["PostgreSQL", "Redis"],
+  },
+  {
+    label: "CLOUD & DEVOPS",
+    items: [
+      "Docker",
+      "Docker Compose",
+      "Nginx",
+      "VPS Deployment",
+      "Git",
+      "GitHub",
+      "Vercel",
+      "CI/CD",
+    ],
+  },
+  {
+    label: "APPLIED AI",
+    items: [
+      "LLM Agents",
+      "Document Retrieval (Embeddings)",
+      "Conversational Memory",
+      "Prompt Design & Few-Shot",
+    ],
+  },
+  {
+    label: "MODELS & APIS",
+    items: [
+      "Gemini API",
+      "OpenAI API",
+      "Anthropic API",
+      "Mistral",
+      "Hugging Face",
+      "Vertex AI",
+    ],
+  },
+  {
+    label: "INTEGRATIONS & QA",
+    items: [
+      "n8n",
+      "WhatsApp Business API",
+      "Shopify API",
+      "WebRTC",
+      "Postman",
+      "Functional & SQLi Testing",
+    ],
+  },
 ];
 
 export const ACHIEVEMENTS = [
-  "Mentor — Build-A-Thon 2025: guided 100+ competing teams on architecture & execution.",
-  "Founder & President — QuantaLoop: BVIMR technical society, 50+ members, hackathons & coding culture.",
-  "Founder — SparkEdge Innovations: custom web, mobile & AI software for 5+ clients.",
-  "Top 25 Finalist — Hack2Hustle Hackathon, out of 200+ teams.",
-  "Top 5 Finalist — Battle of Coders (BOC) DSA Competition.",
-  "Event Lead & Organizer — Nexel: two major technical & entrepreneurial events.",
+  "Top 20 of 1,500+ teams — HackArena (IIIT Delhi).",
+  "Top 25 of 300+ teams — Hackt (Master's Union).",
+  "Top 40 of 1,500+ teams — Microsoft Day Hackathon (live YOLOv8 demo).",
+  "Top 40 — BuildWithDelhi 2.0.",
+  "3rd Place — SIH 2025 Internal Round (BVIMR).",
 ];
 
 export const CERTS = [
-  "Build Real World AI Applications with Gemini and Imagen",
   "Prompt Design in Vertex AI",
+  "Build Real World AI Applications with Gemini and Imagen",
   "Develop GenAI Apps with Gemini and Streamlit",
   "Explore Generative AI with the Vertex AI Gemini API",
-  "Inspect Rich Documents with Gemini — Multimodality & Multimodal RAG",
+  "Inspect Rich Documents with Gemini Multimodality and Multimodal RAG",
 ];

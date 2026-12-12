@@ -1,12 +1,13 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { AnimatePresence, motion, useScroll, useSpring } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import Scramble from "@/components/Scramble";
 
 const LINKS = [
   { label: "MANIFESTO", href: "#about" },
-  { label: "WORK", href: "#work" },
   { label: "CAREER LOG", href: "#experience" },
+  { label: "WORK", href: "#work" },
+  { label: "SKILLS", href: "#skills" },
   { label: "CONTACT", href: "#contact" },
 ];
 
@@ -24,6 +25,15 @@ const Navbar = ({ ready }) => {
   const [open, setOpen] = useState(false);
   const { scrollYProgress } = useScroll();
   const scaleX = useSpring(scrollYProgress, { stiffness: 120, damping: 28 });
+
+  useEffect(() => {
+    if (!open) return;
+    const onKeyDown = (e) => {
+      if (e.key === "Escape") setOpen(false);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [open]);
 
   return (
     <>

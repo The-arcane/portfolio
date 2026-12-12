@@ -49,7 +49,11 @@ const Manifesto = () => (
               >
                 <img
                   src={PROFILE.avatar}
-                  alt="Raunaq Adlakha"
+                  alt="Raunaq Adlakha — Software Developer and Founder of SparkEdge Innovations"
+                  width="400"
+                  height="400"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full aspect-square object-cover grayscale hover:grayscale-0 transition-all duration-700"
                 />
                 <figcaption className="font-mono text-[10px] text-dim pt-2 flex justify-between">
