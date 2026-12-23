@@ -54,7 +54,7 @@ const Manifesto = () => (
                   height="800"
                   loading="lazy"
                   decoding="async"
-                  className="w-full aspect-square object-cover grayscale hover:grayscale-0 transition-all duration-700"
+                  className="w-full aspect-square object-cover transition-transform duration-700"
                 />
                 <figcaption className="font-mono text-[10px] text-dim pt-2 flex justify-between">
                   <span>SUBJECT: RAUNAQ.ADLAKHA</span>

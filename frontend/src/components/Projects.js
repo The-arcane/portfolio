@@ -96,7 +96,7 @@ const Card = ({ project, index, rail = false }) => {
           alt={`${project.title} — ${project.status || "project preview"}`}
           loading="lazy"
           decoding="async"
-          className="w-full h-full object-cover object-top grayscale-[0.55] group-hover:grayscale-0 group-hover:scale-[1.04] transition-all duration-700 ease-out"
+          className="w-full h-full object-cover object-top group-hover:scale-[1.04] transition-transform duration-700 ease-out"
         />
         <span className="absolute top-3 left-3 z-10 font-mono text-[10px] bg-void/85 px-2 py-1 text-acid border border-white/10">
           {project.id}

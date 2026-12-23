@@ -80,14 +80,35 @@ const ParticleField = () => {
       }
     };
 
-    resize();
-    window.addEventListener("resize", resize);
+    const isTouch = window.matchMedia("(hover: none), (pointer: coarse)").matches;
+
+    const drawStatic = () => {
+      ctx.clearRect(0, 0, w, h);
+      ctx.fillStyle = "rgba(200,255,46,0.2)";
+      for (const d of dots) {
+        ctx.beginPath();
+        ctx.arc(d.ox, d.oy, 1.1, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    };
+
+    const onResize = () => {
+      resize();
+      if (isTouch) drawStatic();
+    };
+
+    onResize();
+    window.addEventListener("resize", onResize);
+    if (isTouch) {
+      return () => window.removeEventListener("resize", onResize);
+    }
+
     window.addEventListener("mousemove", onMove);
     window.addEventListener("mouseout", onOut);
     draw();
     return () => {
       cancelAnimationFrame(raf);
-      window.removeEventListener("resize", resize);
+      window.removeEventListener("resize", onResize);
       window.removeEventListener("mousemove", onMove);
       window.removeEventListener("mouseout", onOut);
     };

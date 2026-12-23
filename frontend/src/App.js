@@ -37,6 +37,7 @@ function Home() {
   const [loading, setLoading] = useState(() => !shouldSkipPreloader(hash));
 
   useEffect(() => {
+    if (window.matchMedia?.("(hover: none), (pointer: coarse)")?.matches) return;
     const lenis = new Lenis({ duration: 1.15, smoothWheel: true });
     window.__lenis = lenis;
     let raf;
