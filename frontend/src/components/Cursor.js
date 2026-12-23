@@ -36,7 +36,7 @@ const Cursor = () => {
         style={{ x, y, translateX: "-50%", translateY: "-50%" }}
       />
       <motion.div
-        className="fixed top-0 left-0 z-[94] rounded-full border border-acid/70 pointer-events-none mix-blend-difference"
+        className="fixed top-0 left-0 z-[94] rounded-full border border-acid/70 pointer-events-none"
         style={{ x: rx, y: ry, translateX: "-50%", translateY: "-50%" }}
         animate={{ width: hovering ? 56 : 34, height: hovering ? 56 : 34, opacity: hovering ? 1 : 0.6 }}
         transition={{ duration: 0.25, ease: "easeOut" }}

@@ -35,11 +35,15 @@ const ParticleField = () => {
     };
     const onOut = () => { mouse.x = -9999; mouse.y = -9999; };
 
+    const getAccentRgb = () =>
+      document.documentElement.classList.contains("light") ? "77,124,15" : "200,255,46";
+
     const draw = () => {
       raf = requestAnimationFrame(draw);
       if (canvas.getBoundingClientRect().bottom < -50) return;
       ctx.clearRect(0, 0, w, h);
       const R = 150;
+      const rgb = getAccentRgb();
 
       for (const d of dots) {
         const dx = mouse.x - d.ox;
@@ -47,18 +51,18 @@ const ParticleField = () => {
         const dist = Math.hypot(dx, dy);
         let tx = d.ox;
         let ty = d.oy;
-        let a = 0.2;
+        let a = 0.22;
         if (dist < R) {
           const f = 1 - dist / R;
           tx = d.ox - dx * f * 0.55;
           ty = d.oy - dy * f * 0.55;
-          a = 0.2 + f * 0.8;
+          a = 0.22 + f * 0.78;
         }
         d.x += (tx - d.x) * 0.12;
         d.y += (ty - d.y) * 0.12;
         ctx.beginPath();
         ctx.arc(d.x, d.y, a > 0.3 ? 1.7 : 1.1, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(200,255,46,${a})`;
+        ctx.fillStyle = `rgba(${rgb},${a})`;
         ctx.fill();
       }
 
@@ -70,7 +74,7 @@ const ParticleField = () => {
           const b = dots[j];
           const d = Math.hypot(a.x - b.x, a.y - b.y);
           if (d < 122) {
-            ctx.strokeStyle = `rgba(200,255,46,${(1 - d / 122) * 0.16})`;
+            ctx.strokeStyle = `rgba(${rgb},${(1 - d / 122) * 0.18})`;
             ctx.beginPath();
             ctx.moveTo(a.x, a.y);
             ctx.lineTo(b.x, b.y);
@@ -84,7 +88,7 @@ const ParticleField = () => {
 
     const drawStatic = () => {
       ctx.clearRect(0, 0, w, h);
-      ctx.fillStyle = "rgba(200,255,46,0.2)";
+      ctx.fillStyle = `rgba(${getAccentRgb()},0.24)`;
       for (const d of dots) {
         ctx.beginPath();
         ctx.arc(d.ox, d.oy, 1.1, 0, Math.PI * 2);
@@ -100,7 +104,11 @@ const ParticleField = () => {
     onResize();
     window.addEventListener("resize", onResize);
     if (isTouch) {
-      return () => window.removeEventListener("resize", onResize);
+      window.addEventListener("ra-theme-change", drawStatic);
+      return () => {
+        window.removeEventListener("resize", onResize);
+        window.removeEventListener("ra-theme-change", drawStatic);
+      };
     }
 
     window.addEventListener("mousemove", onMove);

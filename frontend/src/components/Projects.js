@@ -20,7 +20,7 @@ const ProjectLinks = ({ project, compact = false }) => {
           href={project.links.github.url}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 border border-white/20 px-3 py-2 font-mono text-[10px] tracking-widest hover:border-acid hover:text-acid transition-colors"
+          className="inline-flex items-center gap-2 border border-line/20 px-3 py-2 font-mono text-[10px] tracking-widest hover:border-acid hover:text-acid transition-colors"
         >
           <Github size={13} /> GITHUB
         </a>
@@ -76,7 +76,7 @@ const Card = ({ project, index, rail = false }) => {
       aria-label={`Open ${project.title} case study`}
       data-testid={`project-card-${index}`}
       data-hover
-      className={`group relative shrink-0 overflow-hidden border border-white/10 bg-ink cursor-pointer ${
+      className={`group relative shrink-0 overflow-hidden border border-line/10 bg-ink cursor-pointer ${
         rail ? "w-[82vw] sm:w-[58vw] lg:w-[43vw]" : "w-full"
       }`}
     >
@@ -84,12 +84,12 @@ const Card = ({ project, index, rail = false }) => {
         className="pointer-events-none absolute inset-0 z-20 opacity-0 group-hover:opacity-100 transition-opacity duration-500"
         style={{
           background:
-            "radial-gradient(340px circle at var(--mx, 50%) var(--my, 50%), rgba(200,255,46,0.10), transparent 65%)",
+            "radial-gradient(340px circle at var(--mx, 50%) var(--my, 50%), rgb(var(--c-acid) / 0.10), transparent 65%)",
         }}
       />
       <Link
         to={`/projects/${project.slug}`}
-        className="block relative overflow-hidden border-b border-white/10 aspect-[16/9]"
+        className="block relative overflow-hidden border-b border-line/10 aspect-[16/9]"
       >
         <img
           src={project.image}
@@ -98,15 +98,15 @@ const Card = ({ project, index, rail = false }) => {
           decoding="async"
           className="w-full h-full object-cover object-top group-hover:scale-[1.04] transition-transform duration-700 ease-out"
         />
-        <span className="absolute top-3 left-3 z-10 font-mono text-[10px] bg-void/85 px-2 py-1 text-acid border border-white/10">
+        <span className="absolute top-3 left-3 z-10 font-mono text-[10px] bg-void/85 px-2 py-1 text-acid border border-line/10">
           {project.id}
         </span>
         {project.period && (
-          <span className="absolute top-3 right-3 z-10 font-mono text-[9px] tracking-widest bg-void/85 px-2 py-1 text-bone/80 border border-white/10">
+          <span className="absolute top-3 right-3 z-10 font-mono text-[9px] tracking-widest bg-void/85 px-2 py-1 text-bone/80 border border-line/10">
             {project.period}
           </span>
         )}
-        <span className="absolute right-3 bottom-3 z-10 inline-flex items-center gap-1 bg-void/85 border border-white/15 px-2.5 py-1 font-mono text-[10px] text-bone">
+        <span className="absolute right-3 bottom-3 z-10 inline-flex items-center gap-1 bg-void/85 border border-line/15 px-2.5 py-1 font-mono text-[10px] text-bone">
           CASE STUDY <ArrowUpRight size={11} />
         </span>
       </Link>
@@ -124,7 +124,7 @@ const Card = ({ project, index, rail = false }) => {
           {project.tags.map((tag) => (
             <span
               key={tag}
-              className="font-mono text-[9px] md:text-[10px] tracking-widest border border-white/15 text-bone/60 px-2 py-1"
+              className="font-mono text-[9px] md:text-[10px] tracking-widest border border-line/15 text-bone/60 px-2 py-1"
             >
               {tag}
             </span>
@@ -188,7 +188,7 @@ const Rail = () => {
             href={PROFILE.socials[1].href}
             target="_blank"
             rel="noopener noreferrer"
-            className="group shrink-0 w-[30vw] border border-white/10 hover:border-acid/60 bg-ink flex flex-col items-center justify-center gap-4 transition-colors"
+            className="group shrink-0 w-[30vw] border border-line/10 hover:border-acid/60 bg-ink flex flex-col items-center justify-center gap-4 transition-colors"
           >
             <span className="font-display font-extrabold text-2xl text-stroke group-hover:text-acid text-center px-6 transition-colors">
               MORE ON GITHUB
@@ -196,7 +196,7 @@ const Rail = () => {
             <ArrowRight className="text-acid" size={28} />
           </a>
         </motion.div>
-        <div className="absolute bottom-8 left-10 right-10 h-px bg-white/10">
+        <div className="absolute bottom-8 left-10 right-10 h-px bg-line/10">
           <motion.div style={{ scaleX: scrollYProgress }} className="h-full bg-acid origin-left" />
         </div>
       </div>
@@ -221,7 +221,7 @@ const useIsDesktop = () => {
 const Projects = () => {
   const isDesktop = useIsDesktop();
   return (
-    <section id="work" data-testid="projects-section" className="py-24 md:py-0">
+    <section id="work" data-testid="projects-section" className="py-16 md:py-0">
       {isDesktop ? (
         <Rail />
       ) : (

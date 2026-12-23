@@ -3,7 +3,7 @@ import { Reveal, SectionHead } from "@/components/Reveal";
 import { ACHIEVEMENTS, CERTS } from "@/data/content";
 
 const Credentials = () => (
-  <section id="proof" data-testid="credentials-section" className="px-6 md:px-10 py-24 md:py-36">
+  <section id="proof" data-testid="credentials-section" className="px-6 md:px-10 py-16 md:py-24">
     <SectionHead index="05" title="PROOF OF WORK" hint="RECEIPTS, NOT CLAIMS" />
 
     <div className="grid md:grid-cols-2 gap-12 md:gap-16">
@@ -15,7 +15,7 @@ const Credentials = () => (
         </Reveal>
         {ACHIEVEMENTS.map((a, i) => (
           <Reveal key={i} delay={i * 0.05}>
-            <div data-testid={`achievement-${i}`} data-hover className="group flex gap-4 border-t border-white/10 last:border-b py-5 hover:pl-3 transition-all duration-400">
+            <div data-testid={`achievement-${i}`} data-hover className="group flex gap-4 border-t border-line/10 last:border-b py-4 hover:pl-3 transition-all duration-400">
               <span className="font-mono text-xs text-acid pt-0.5">{String(i + 1).padStart(2, "0")}</span>
               <p className="font-mono text-[11px] md:text-xs text-bone/70 leading-relaxed group-hover:text-bone transition-colors">{a}</p>
             </div>
@@ -29,12 +29,12 @@ const Credentials = () => (
             <BadgeCheck size={12} /> GOOGLE CLOUD SKILL BADGES (5) · APR — MAY 2025
           </span>
         </Reveal>
-        <div className="border border-white/10 bg-ink p-6 md:p-8">
+        <div className="border border-line/10 bg-ink p-6 md:p-8">
           {CERTS.map((c, i) => (
             <Reveal key={c} delay={i * 0.05}>
-              <div data-testid={`cert-${i}`} data-hover className="group flex items-start justify-between gap-4 border-t border-white/10 first:border-0 py-4">
+              <div data-testid={`cert-${i}`} data-hover className="group flex items-start justify-between gap-4 border-t border-line/10 first:border-0 py-3.5">
                 <p className="font-mono text-[11px] md:text-xs text-bone/70 leading-relaxed group-hover:text-acid transition-colors">{c}</p>
-                <span className="font-mono text-[9px] text-dim shrink-0 border border-white/15 px-2 py-0.5">GCP</span>
+                <span className="font-mono text-[9px] text-dim shrink-0 border border-line/15 px-2 py-0.5">GCP</span>
               </div>
             </Reveal>
           ))}

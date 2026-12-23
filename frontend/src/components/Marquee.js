@@ -45,7 +45,7 @@ const Marquee = () => {
   const x = useTransform(baseX, (v) => `${wrap(-50, 0, v)}%`);
 
   return (
-    <div data-testid="marquee" className="border-y border-white/10 py-5 md:py-7 overflow-hidden bg-void relative z-10">
+    <div data-testid="marquee" className="border-y border-line/10 py-4 md:py-6 overflow-hidden bg-void relative z-10">
       <motion.div style={{ x }} className="marquee-track">
         <motion.div style={{ skewX }} className="flex shrink-0 will-change-transform">
           <Row /><Row />

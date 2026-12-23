@@ -14,11 +14,12 @@ module.exports = {
         sm: 'calc(var(--radius) - 4px)'
       },
       colors: {
-        void: '#050505',
-        ink: '#0a0a0a',
-        bone: '#e8e6df',
-        acid: '#c8ff2e',
-        dim: '#8c8c82',
+        void: 'rgb(var(--c-void) / <alpha-value>)',
+        ink: 'rgb(var(--c-ink) / <alpha-value>)',
+        bone: 'rgb(var(--c-bone) / <alpha-value>)',
+        acid: 'rgb(var(--c-acid) / <alpha-value>)',
+        dim: 'rgb(var(--c-dim) / <alpha-value>)',
+        line: 'rgb(var(--c-line) / <alpha-value>)',
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',
         card: {

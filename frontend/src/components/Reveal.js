@@ -15,7 +15,7 @@ export const Reveal = ({ children, delay = 0, y = 44, className = "" }) => (
 
 export const SectionHead = ({ index, title, hint }) => (
   <Reveal>
-    <div className="flex items-end justify-between border-b border-white/10 pb-5 mb-12 md:mb-16">
+    <div className="flex items-end justify-between border-b border-line/10 pb-4 mb-8 md:mb-12">
       <div className="flex items-baseline gap-4">
         <span className="font-mono text-xs text-acid">{index}</span>
         <h2 className="font-display font-extrabold text-3xl md:text-5xl tracking-tight">

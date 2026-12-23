@@ -172,7 +172,7 @@ const Hero = ({ ready }) => {
                     download="Raunaq_Resume.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 border border-white/25 text-bone font-mono text-xs tracking-widest px-6 py-3 hover:border-acid hover:text-acid transition-colors"
+                    className="inline-flex items-center gap-2 border border-line/25 text-bone font-mono text-xs tracking-widest px-6 py-3 hover:border-acid hover:text-acid transition-colors"
                   >
                     RESUME.PDF
                   </a>

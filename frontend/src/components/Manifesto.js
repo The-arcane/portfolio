@@ -24,10 +24,10 @@ const Counter = ({ value }) => {
 };
 
 const Manifesto = () => (
-  <section id="about" data-testid="manifesto-section" className="relative px-6 md:px-10 py-24 md:py-36">
+  <section id="about" data-testid="manifesto-section" className="relative px-6 md:px-10 py-16 md:py-24">
     <SectionHead index="01" title="THE MANIFESTO" hint="04 CHAPTERS — NO FLUFF" />
 
-    <div className="space-y-12 md:space-y-16">
+    <div className="space-y-10 md:space-y-12">
       {CHAPTERS.map((c, i) => (
         <div key={c.num} className="grid md:grid-cols-12 gap-6 md:gap-6 items-start">
           <Reveal className={`md:col-span-3 ${i % 2 ? "md:order-3 md:text-right" : ""}`}>
@@ -45,7 +45,7 @@ const Manifesto = () => (
               <motion.figure
                 data-hover
                 whileHover={{ rotate: -1.5 }}
-                className="mt-8 w-56 md:w-64 border border-white/15 p-2 bg-ink"
+                className="mt-8 w-56 md:w-64 border border-line/15 p-2 bg-ink"
               >
                 <img
                   src={PROFILE.avatar}
@@ -73,7 +73,7 @@ const Manifesto = () => (
       ))}
     </div>
 
-    <div className="grid grid-cols-1 sm:grid-cols-3 gap-px bg-white/10 border border-white/10 mt-24 md:mt-32">
+    <div className="grid grid-cols-1 sm:grid-cols-3 gap-px bg-line/10 border border-line/10 mt-14 md:mt-20">
       {STATS.map((s, i) => (
         <Reveal key={s.label} delay={i * 0.08} className="bg-void">
           <div className="p-6 sm:p-7 md:p-10 group hover:bg-ink transition-colors" data-hover>

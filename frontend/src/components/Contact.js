@@ -3,7 +3,7 @@ import { Reveal } from "@/components/Reveal";
 import { PROFILE } from "@/data/content";
 
 const Contact = () => (
-  <section id="contact" data-testid="contact-section" className="relative min-h-[92svh] md:min-h-[92vh] flex flex-col justify-between px-5 sm:px-6 md:px-10 pt-24 md:pt-32 pb-6 overflow-hidden">
+  <section id="contact" data-testid="contact-section" className="relative flex flex-col justify-between px-5 sm:px-6 md:px-10 pt-16 md:pt-24 pb-8 overflow-hidden">
     <div className="glow-orb" style={{ top: "auto", bottom: "-20%", right: "20%" }} />
 
     <div className="relative z-10">
@@ -47,7 +47,7 @@ const Contact = () => (
           <a
             data-testid="contact-phone-button"
             href={PROFILE.phoneHref}
-            className="inline-flex items-center gap-2 border border-white/25 text-bone font-mono text-xs tracking-widest px-6 py-3 hover:border-acid hover:text-acid transition-colors"
+            className="inline-flex items-center gap-2 border border-line/25 text-bone font-mono text-xs tracking-widest px-6 py-3 hover:border-acid hover:text-acid transition-colors"
           >
             <Phone size={14} /> {PROFILE.phone}
           </a>
@@ -56,7 +56,7 @@ const Contact = () => (
     </div>
 
     <footer className="relative z-10 mt-16">
-      <div className="flex flex-wrap gap-x-8 gap-y-3 border-t border-white/10 pt-6">
+      <div className="flex flex-wrap gap-x-8 gap-y-3 border-t border-line/10 pt-6">
         {PROFILE.socials.map((s) => (
           <a
             key={s.label}
@@ -71,7 +71,7 @@ const Contact = () => (
           </a>
         ))}
       </div>
-      <div className="flex flex-col md:flex-row justify-between gap-2 border-t border-white/10 mt-6 pt-5 font-mono text-[10px] text-dim">
+      <div className="flex flex-col md:flex-row justify-between gap-2 border-t border-line/10 mt-6 pt-5 font-mono text-[10px] text-dim">
         <span>© 2026 RAUNAQ ADLAKHA — ALL SYSTEMS OPERATIONAL</span>
         <span>{PROFILE.location}</span>
         <span className="text-acid">DESIGNED TO BE REMEMBERED.</span>

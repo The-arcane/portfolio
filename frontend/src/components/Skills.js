@@ -2,7 +2,7 @@ import { Reveal, SectionHead } from "@/components/Reveal";
 import { SKILLS } from "@/data/content";
 
 const Skills = () => (
-  <section id="skills" data-testid="skills-section" className="py-24 md:py-36">
+  <section id="skills" data-testid="skills-section" className="py-16 md:py-24">
     <div className="px-6 md:px-10">
       <SectionHead index="04" title="THE TOOLBELT" hint="HOVER A ROW — IT BITES BACK" />
     </div>
@@ -13,7 +13,7 @@ const Skills = () => (
           <div
             data-testid={`skill-row-${i}`}
             data-hover
-            className="group border-t border-white/10 last:border-b px-6 md:px-10 py-6 md:py-8 grid md:grid-cols-[220px_1fr] gap-2 md:gap-8 items-baseline hover:bg-acid transition-colors duration-300"
+            className="group border-t border-line/10 last:border-b px-6 md:px-10 py-5 md:py-7 grid md:grid-cols-[220px_1fr] gap-2 md:gap-8 items-baseline hover:bg-acid transition-colors duration-300"
           >
             <span className="font-mono text-[10px] md:text-xs tracking-[0.25em] text-acid group-hover:text-void transition-colors">
               {s.label}

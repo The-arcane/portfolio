@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { AnimatePresence, motion, useScroll, useSpring } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import Scramble from "@/components/Scramble";
+import ThemeToggle from "@/components/ThemeToggle";
 
 const LINKS = [
   { label: "MANIFESTO", href: "#about" },
@@ -42,7 +43,7 @@ const Navbar = ({ ready }) => {
         initial={{ y: -80, opacity: 0 }}
         animate={ready ? { y: 0, opacity: 1 } : {}}
         transition={{ duration: 0.8, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
-        className="fixed top-0 inset-x-0 z-[70] px-6 md:px-10 py-5 flex items-center justify-between mix-blend-difference"
+        className="fixed top-0 inset-x-0 z-[70] px-6 md:px-10 py-4 flex items-center justify-between bg-void/80 backdrop-blur-md border-b border-line/10 transition-colors"
       >
         <a
           data-testid="nav-logo"
@@ -53,28 +54,32 @@ const Navbar = ({ ready }) => {
           R<span className="text-acid">//</span>A
         </a>
 
-        <nav className="hidden md:flex items-center gap-8">
-          {LINKS.map((l) => (
-            <a
-              key={l.href}
-              data-testid={`nav-link-${l.label.toLowerCase().replace(/\s/g, "-")}`}
-              href={l.href}
-              onClick={(e) => scrollTo(e, l.href)}
-              className="link-underline font-mono text-[11px] tracking-[0.2em] text-bone/80 hover:text-bone transition-colors"
-            >
-              <Scramble text={l.label} />
-            </a>
-          ))}
-        </nav>
+        <div className="flex items-center gap-4 md:gap-8">
+          <nav className="hidden md:flex items-center gap-8">
+            {LINKS.map((l) => (
+              <a
+                key={l.href}
+                data-testid={`nav-link-${l.label.toLowerCase().replace(/\s/g, "-")}`}
+                href={l.href}
+                onClick={(e) => scrollTo(e, l.href)}
+                className="link-underline font-mono text-[11px] tracking-[0.2em] text-bone/80 hover:text-bone transition-colors"
+              >
+                <Scramble text={l.label} />
+              </a>
+            ))}
+          </nav>
 
-        <button
-          data-testid="nav-menu-button"
-          onClick={() => setOpen(true)}
-          className="md:hidden text-bone"
-          aria-label="Open menu"
-        >
-          <Menu size={22} />
-        </button>
+          <ThemeToggle />
+
+          <button
+            data-testid="nav-menu-button"
+            onClick={() => setOpen(true)}
+            className="md:hidden text-bone"
+            aria-label="Open menu"
+          >
+            <Menu size={22} />
+          </button>
+        </div>
       </motion.header>
 
       <motion.div className="fixed top-0 inset-x-0 h-[2px] bg-acid origin-left z-[75]" style={{ scaleX }} />

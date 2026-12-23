@@ -2,7 +2,7 @@ import { Reveal } from "@/components/Reveal";
 import { EXPERIENCE, EDUCATION } from "@/data/content";
 
 const Experience = () => (
-  <section id="experience" data-testid="experience-section" className="px-6 md:px-10 py-24 md:py-36">
+  <section id="experience" data-testid="experience-section" className="px-6 md:px-10 py-16 md:py-24">
     <div className="grid md:grid-cols-12 gap-10">
       <div className="md:col-span-4">
         <div className="md:sticky md:top-28">
@@ -17,10 +17,10 @@ const Experience = () => (
           </Reveal>
 
           <Reveal delay={0.15} className="mt-10">
-            <div className="border border-white/10 p-5 bg-ink">
+            <div className="border border-line/10 p-5 bg-ink">
               <span className="font-mono text-[10px] tracking-[0.25em] text-acid">EDUCATION</span>
               {EDUCATION.map((e) => (
-                <div key={e.title} className="mt-4 border-t border-white/10 pt-4 first:border-0 first:pt-0 first:mt-3">
+                <div key={e.title} className="mt-4 border-t border-line/10 pt-4 first:border-0 first:pt-0 first:mt-3">
                   <p className="font-display text-sm md:text-base text-bone">{e.title}</p>
                   <p className="font-mono text-[11px] text-dim mt-1">{e.org}</p>
                   <p className="font-mono text-[10px] text-acid mt-1">{e.period}</p>
@@ -38,7 +38,7 @@ const Experience = () => (
             <article
               data-testid={`experience-item-${i}`}
               data-hover
-              className="group border-t border-white/10 last:border-b py-7 md:py-9 px-2 md:px-4 grid grid-cols-[44px_1fr] md:grid-cols-[60px_1fr_auto] gap-4 hover:bg-white/[0.03] hover:pl-4 md:hover:pl-6 transition-all duration-500"
+              className="group border-t border-line/10 last:border-b py-6 md:py-8 px-2 md:px-4 grid grid-cols-[44px_1fr] md:grid-cols-[60px_1fr_auto] gap-4 hover:bg-line/[0.03] hover:pl-4 md:hover:pl-6 transition-all duration-500"
             >
               <span className="font-mono text-xs text-acid pt-1">{String(i + 1).padStart(2, "0")}</span>
               <div>

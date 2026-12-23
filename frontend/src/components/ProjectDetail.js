@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowRight, ExternalLink, Github, Mail } from "lucide-react"
 import { PROJECTS, getProject } from "@/data/projects";
 import { PROFILE } from "@/data/content";
 import NotFound from "@/components/NotFound";
+import ThemeToggle from "@/components/ThemeToggle";
 
 const Action = ({ enabled, href, icon, children, variant = "outline" }) => {
   if (!enabled || !href) return null;
@@ -12,7 +13,7 @@ const Action = ({ enabled, href, icon, children, variant = "outline" }) => {
       ? "bg-acid text-void hover:bg-bone"
       : variant === "accent"
         ? "border border-acid/60 text-acid hover:bg-acid hover:text-void"
-        : "border border-white/25 text-bone hover:border-acid hover:text-acid";
+        : "border border-line/25 text-bone hover:border-acid hover:text-acid";
   return (
     <a
       href={href}
@@ -51,7 +52,7 @@ const ProjectDetail = () => {
     <main className="min-h-screen bg-void text-bone px-5 sm:px-6 md:px-10 py-7 md:py-10">
       <div className="max-w-7xl mx-auto">
         {/* Top Bar */}
-        <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-5">
+        <div className="flex flex-wrap items-center justify-between gap-4 border-b border-line/10 pb-5">
           <Link
             to="/#work"
             className="inline-flex items-center gap-2 font-mono text-xs tracking-widest text-dim hover:text-acid transition-colors"
@@ -63,12 +64,13 @@ const ProjectDetail = () => {
               <span className="border border-acid/40 text-acid px-2.5 py-1">{project.status}</span>
             )}
             {project.period && <span className="text-dim hidden sm:inline">{project.period}</span>}
+            <ThemeToggle />
           </div>
         </div>
 
         {/* Hero */}
         <section className="grid lg:grid-cols-[1.15fr_0.85fr] gap-8 lg:gap-14 mt-10 md:mt-14 items-start">
-          <div className="overflow-hidden border border-white/10 bg-ink">
+          <div className="overflow-hidden border border-line/10 bg-ink">
             <img
               src={project.image}
               alt={`${project.title} — ${project.status || "project showcase"}`}
@@ -92,7 +94,7 @@ const ProjectDetail = () => {
               {project.tags.map((tag) => (
                 <span
                   key={tag}
-                  className="font-mono text-[10px] tracking-widest border border-white/15 px-2.5 py-1.5 text-bone/75 bg-ink"
+                  className="font-mono text-[10px] tracking-widest border border-line/15 px-2.5 py-1.5 text-bone/75 bg-ink"
                 >
                   {tag}
                 </span>
@@ -129,7 +131,7 @@ const ProjectDetail = () => {
         {/* Meta / Impact Strip */}
         <section
           aria-label="Project overview"
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/10 border border-white/10 mt-12 md:mt-16"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-line/10 border border-line/10 mt-10 md:mt-14"
         >
           <MetaItem label="ROLE" value={project.role || "Full-Stack Engineer"} />
           <MetaItem label="TIMELINE" value={project.period || "2026"} />
@@ -139,7 +141,7 @@ const ProjectDetail = () => {
 
         {/* 01 — Problem & Context */}
         {project.problem && (
-          <section className="grid md:grid-cols-[0.3fr_0.7fr] gap-6 md:gap-12 border-t border-white/10 mt-16 md:mt-20 pt-8 md:pt-12">
+          <section className="grid md:grid-cols-[0.3fr_0.7fr] gap-6 md:gap-12 border-t border-line/10 mt-12 md:mt-16 pt-8 md:pt-10">
             <div>
               <span className="font-mono text-xs tracking-[0.25em] text-acid">
                 01 · THE CHALLENGE
@@ -156,7 +158,7 @@ const ProjectDetail = () => {
 
         {/* 02 — System Architecture */}
         {project.architecture?.length > 0 && (
-          <section className="grid md:grid-cols-[0.3fr_0.7fr] gap-6 md:gap-12 border-t border-white/10 mt-14 md:mt-20 pt-8 md:pt-12">
+          <section className="grid md:grid-cols-[0.3fr_0.7fr] gap-6 md:gap-12 border-t border-line/10 mt-12 md:mt-16 pt-8 md:pt-10">
             <div>
               <span className="font-mono text-xs tracking-[0.25em] text-acid">
                 02 · ARCHITECTURE
@@ -169,7 +171,7 @@ const ProjectDetail = () => {
               {project.architecture.map((item, idx) => (
                 <div
                   key={item.layer}
-                  className="border border-white/10 bg-ink p-5 md:p-6 flex flex-col gap-2"
+                  className="border border-line/10 bg-ink p-5 md:p-6 flex flex-col gap-2"
                 >
                   <div className="flex items-center justify-between gap-2">
                     <h3 className="font-display font-bold text-sm md:text-base text-bone">
@@ -187,7 +189,7 @@ const ProjectDetail = () => {
         )}
 
         {/* 03 — What Shipped */}
-        <section className="grid md:grid-cols-[0.3fr_0.7fr] gap-6 md:gap-12 border-t border-white/10 mt-14 md:mt-20 pt-8 md:pt-12">
+        <section className="grid md:grid-cols-[0.3fr_0.7fr] gap-6 md:gap-12 border-t border-line/10 mt-12 md:mt-16 pt-8 md:pt-10">
           <div>
             <span className="font-mono text-xs tracking-[0.25em] text-acid">
               03 · DELIVERABLES
@@ -200,7 +202,7 @@ const ProjectDetail = () => {
             {project.highlights.map((highlight, index) => (
               <li
                 key={highlight}
-                className="flex gap-4 font-mono text-xs md:text-sm text-bone/80 leading-relaxed border-b border-white/5 pb-4 last:border-0 last:pb-0"
+                className="flex gap-4 font-mono text-xs md:text-sm text-bone/80 leading-relaxed border-b border-line/10 pb-4 last:border-0 last:pb-0"
               >
                 <span className="text-acid shrink-0 font-bold">
                   {String(index + 1).padStart(2, "0")}
@@ -213,7 +215,7 @@ const ProjectDetail = () => {
 
         {/* 04 — Engineering Decisions */}
         {project.decisions?.length > 0 && (
-          <section className="grid md:grid-cols-[0.3fr_0.7fr] gap-6 md:gap-12 border-t border-white/10 mt-14 md:mt-20 pt-8 md:pt-12">
+          <section className="grid md:grid-cols-[0.3fr_0.7fr] gap-6 md:gap-12 border-t border-line/10 mt-12 md:mt-16 pt-8 md:pt-10">
             <div>
               <span className="font-mono text-xs tracking-[0.25em] text-acid">
                 04 · KEY DECISIONS
@@ -242,7 +244,7 @@ const ProjectDetail = () => {
 
         {/* 05 — Outcome */}
         {project.outcome && (
-          <section className="grid md:grid-cols-[0.3fr_0.7fr] gap-6 md:gap-12 border-t border-white/10 mt-14 md:mt-20 pt-8 md:pt-12">
+          <section className="grid md:grid-cols-[0.3fr_0.7fr] gap-6 md:gap-12 border-t border-line/10 mt-12 md:mt-16 pt-8 md:pt-10">
             <div>
               <span className="font-mono text-xs tracking-[0.25em] text-acid">
                 05 · OUTCOME
@@ -268,11 +270,11 @@ const ProjectDetail = () => {
         {/* Prev / Next Navigation */}
         <nav
           aria-label="Project navigation"
-          className="grid sm:grid-cols-2 gap-4 border-t border-white/10 mt-20 pt-8"
+          className="grid sm:grid-cols-2 gap-4 border-t border-line/10 mt-14 pt-8"
         >
           <Link
             to={`/projects/${prevProject.slug}`}
-            className="group border border-white/10 hover:border-acid/60 bg-ink p-5 transition-colors"
+            className="group border border-line/10 hover:border-acid/60 bg-ink p-5 transition-colors"
           >
             <span className="font-mono text-[10px] tracking-[0.25em] text-dim flex items-center gap-2">
               <ArrowLeft size={12} /> PREVIOUS · {prevProject.id}
@@ -283,7 +285,7 @@ const ProjectDetail = () => {
           </Link>
           <Link
             to={`/projects/${nextProject.slug}`}
-            className="group border border-white/10 hover:border-acid/60 bg-ink p-5 sm:text-right transition-colors"
+            className="group border border-line/10 hover:border-acid/60 bg-ink p-5 sm:text-right transition-colors"
           >
             <span className="font-mono text-[10px] tracking-[0.25em] text-dim inline-flex items-center gap-2 sm:justify-end">
               NEXT · {nextProject.id} <ArrowRight size={12} />

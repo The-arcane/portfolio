@@ -40,7 +40,7 @@ const Preloader = ({ onDone }) => {
       </div>
 
       <div>
-        <div className="h-px w-full bg-white/10 relative overflow-hidden">
+        <div className="h-px w-full bg-line/10 relative overflow-hidden">
           <div className="absolute left-0 top-0 h-full bg-acid transition-all duration-150" style={{ width: `${n}%` }} />
         </div>
         <div className="flex justify-between font-mono text-[10px] md:text-xs text-dim mt-3">
