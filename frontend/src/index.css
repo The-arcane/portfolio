@@ -34,30 +34,30 @@
     }
 
     html.light {
-        --c-void: 247 246 242;
-        --c-ink: 237 235 227;
-        --c-bone: 17 17 16;
-        --c-acid: 77 124 15;
-        --c-dim: 82 82 76;
-        --c-line: 17 17 16;
+        --c-void: 255 255 255;
+        --c-ink: 244 244 245;
+        --c-bone: 9 9 11;
+        --c-acid: 37 99 235;
+        --c-dim: 82 82 91;
+        --c-line: 9 9 11;
 
-        --background: 48 24% 96%;
-        --foreground: 60 3% 6%;
-        --card: 48 19% 91%;
-        --card-foreground: 60 3% 6%;
-        --popover: 48 19% 91%;
-        --popover-foreground: 60 3% 6%;
-        --primary: 85 78% 27%;
-        --primary-foreground: 48 24% 96%;
-        --secondary: 48 15% 88%;
-        --secondary-foreground: 60 3% 6%;
-        --muted: 48 15% 88%;
-        --muted-foreground: 60 4% 31%;
-        --accent: 85 78% 27%;
-        --accent-foreground: 48 24% 96%;
-        --border: 48 10% 82%;
-        --input: 48 10% 82%;
-        --ring: 85 78% 27%;
+        --background: 0 0% 100%;
+        --foreground: 240 10% 4%;
+        --card: 240 5% 96%;
+        --card-foreground: 240 10% 4%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 240 10% 4%;
+        --primary: 221 83% 53%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 240 5% 96%;
+        --secondary-foreground: 240 10% 4%;
+        --muted: 240 5% 96%;
+        --muted-foreground: 240 4% 34%;
+        --accent: 221 83% 53%;
+        --accent-foreground: 0 0% 100%;
+        --border: 240 6% 88%;
+        --input: 240 6% 88%;
+        --ring: 221 83% 53%;
     }
 }
 
@@ -153,8 +153,10 @@
     animation: grain 0.6s steps(4) infinite;
 }
 
-html.light .noise {
-    opacity: 0.03;
+html.light .noise,
+html.light .scanlines {
+    opacity: 0;
+    animation: none;
 }
 
 @keyframes grain {
@@ -190,8 +192,16 @@ html.light .noise {
 
 html.light .grid-floor {
     background-image:
-        linear-gradient(rgb(var(--c-acid) / 0.14) 1px, transparent 1px),
-        linear-gradient(90deg, rgb(var(--c-acid) / 0.14) 1px, transparent 1px);
+        linear-gradient(rgb(var(--c-line) / 0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgb(var(--c-line) / 0.06) 1px, transparent 1px);
+}
+
+html.light .glow-orb {
+    background: radial-gradient(circle, rgb(var(--c-acid) / 0.09), transparent 64%);
+}
+
+html.light .text-stroke-faint {
+    -webkit-text-stroke: 1px rgb(var(--c-bone) / 0.16);
 }
 
 .glow-orb {

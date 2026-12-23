@@ -18,7 +18,7 @@ function applyTheme(theme) {
   document.documentElement.classList.toggle("light", isLight);
   document.documentElement.classList.toggle("dark", !isLight);
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute("content", isLight ? "#f7f6f2" : "#050505");
+  if (meta) meta.setAttribute("content", isLight ? "#ffffff" : "#050505");
   try {
     localStorage.setItem(STORAGE_KEY, theme);
   } catch {

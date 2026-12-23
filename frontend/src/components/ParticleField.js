@@ -36,7 +36,7 @@ const ParticleField = () => {
     const onOut = () => { mouse.x = -9999; mouse.y = -9999; };
 
     const getAccentRgb = () =>
-      document.documentElement.classList.contains("light") ? "77,124,15" : "200,255,46";
+      document.documentElement.classList.contains("light") ? "37,99,235" : "200,255,46";
 
     const draw = () => {
       raf = requestAnimationFrame(draw);

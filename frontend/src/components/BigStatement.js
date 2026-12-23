@@ -10,10 +10,10 @@ const ACID_WORDS = new Set(["SYSTEMS", "BUSINESSES,", "AUTOMATE", "SHIP"]);
 
 const Word = ({ children, progress, range, acid, isLight }) => {
   const opacity = useTransform(progress, range, [0.16, 1]);
-  const muted = isLight ? "#c2c0b6" : "#33332e";
+  const muted = isLight ? "#d4d4d8" : "#33332e";
   const active = acid
-    ? (isLight ? "#4d7c0f" : "#c8ff2e")
-    : (isLight ? "#111110" : "#e8e6df");
+    ? (isLight ? "#2563eb" : "#c8ff2e")
+    : (isLight ? "#09090b" : "#e8e6df");
   const color = useTransform(progress, range, [muted, active]);
   return (
     <motion.span style={{ opacity, color }} className="inline-block mr-[0.26em] will-change-[opacity]">
