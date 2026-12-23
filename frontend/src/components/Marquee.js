@@ -15,7 +15,7 @@ const Row = () => (
   <>
     {ITEMS.map((t, i) => (
       <span key={i} className="flex items-center shrink-0">
-        <span data-hover className="font-display font-extrabold text-2xl md:text-4xl text-stroke-faint px-6 md:px-10 hover:text-acid transition-colors duration-300">
+        <span data-hover className="font-display font-extrabold text-xl md:text-3xl tracking-tight text-bone/80 px-6 md:px-10 hover:text-acid transition-colors duration-300">
           {t}
         </span>
         <span className="text-acid text-lg md:text-2xl">✦</span>

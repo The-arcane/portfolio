@@ -31,7 +31,7 @@ const Manifesto = () => (
       {CHAPTERS.map((c, i) => (
         <div key={c.num} className="grid md:grid-cols-12 gap-6 md:gap-6 items-start">
           <Reveal className={`md:col-span-3 ${i % 2 ? "md:order-3 md:text-right" : ""}`}>
-            <span className="font-display font-black text-6xl md:text-8xl text-stroke-faint leading-none" data-hover>
+            <span className="font-display font-black text-6xl md:text-8xl text-bone/20 leading-none select-none" data-hover>
               {c.num}
             </span>
           </Reveal>

@@ -34,29 +34,29 @@
     }
 
     html.light {
-        --c-void: 255 255 255;
-        --c-ink: 244 244 245;
-        --c-bone: 9 9 11;
+        --c-void: 239 242 246;
+        --c-ink: 227 232 240;
+        --c-bone: 15 23 42;
         --c-acid: 37 99 235;
-        --c-dim: 82 82 91;
-        --c-line: 9 9 11;
+        --c-dim: 71 85 105;
+        --c-line: 15 23 42;
 
-        --background: 0 0% 100%;
-        --foreground: 240 10% 4%;
-        --card: 240 5% 96%;
-        --card-foreground: 240 10% 4%;
-        --popover: 0 0% 100%;
-        --popover-foreground: 240 10% 4%;
+        --background: 214 27% 95%;
+        --foreground: 222 47% 11%;
+        --card: 217 28% 92%;
+        --card-foreground: 222 47% 11%;
+        --popover: 214 27% 95%;
+        --popover-foreground: 222 47% 11%;
         --primary: 221 83% 53%;
-        --primary-foreground: 0 0% 100%;
-        --secondary: 240 5% 96%;
-        --secondary-foreground: 240 10% 4%;
-        --muted: 240 5% 96%;
-        --muted-foreground: 240 4% 34%;
+        --primary-foreground: 214 27% 95%;
+        --secondary: 217 28% 92%;
+        --secondary-foreground: 222 47% 11%;
+        --muted: 217 28% 92%;
+        --muted-foreground: 215 19% 35%;
         --accent: 221 83% 53%;
-        --accent-foreground: 0 0% 100%;
-        --border: 240 6% 88%;
-        --input: 240 6% 88%;
+        --accent-foreground: 214 27% 95%;
+        --border: 215 20% 82%;
+        --input: 215 20% 82%;
         --ring: 221 83% 53%;
     }
 }
@@ -201,7 +201,7 @@ html.light .glow-orb {
 }
 
 html.light .text-stroke-faint {
-    -webkit-text-stroke: 1px rgb(var(--c-bone) / 0.16);
+    -webkit-text-stroke: 1px rgb(var(--c-bone) / 0.4);
 }
 
 .glow-orb {
