@@ -27,17 +27,23 @@ const Manifesto = () => (
   <section id="about" data-testid="manifesto-section" className="relative px-6 md:px-10 py-16 md:py-24">
     <SectionHead index="01" title="THE MANIFESTO" hint="04 CHAPTERS — NO FLUFF" />
 
-    <div className="space-y-10 md:space-y-12">
+    <div className="space-y-8 md:space-y-10">
       {CHAPTERS.map((c, i) => (
-        <div key={c.num} className="grid md:grid-cols-12 gap-6 md:gap-6 items-start">
-          <Reveal className={`md:col-span-3 ${i % 2 ? "md:order-3 md:text-right" : ""}`}>
-            <span className="font-display font-black text-6xl md:text-8xl text-bone/20 leading-none select-none" data-hover>
+        <div
+          key={c.num}
+          className="grid md:grid-cols-12 gap-4 md:gap-6 items-start border-t border-line/10 pt-8 md:pt-10 first:border-0 first:pt-0"
+        >
+          <Reveal className="md:col-span-3">
+            <span
+              className="font-display font-black text-5xl md:text-7xl text-bone/25 leading-none select-none"
+              data-hover
+            >
               {c.num}
             </span>
           </Reveal>
 
-          <Reveal delay={0.1} className={`md:col-span-6 ${i % 2 ? "md:order-1 md:col-start-4" : ""}`}>
-            <h3 className="font-display font-extrabold text-xl md:text-3xl tracking-tight text-bone mb-4">
+          <Reveal delay={0.08} className="md:col-span-7">
+            <h3 className="font-display font-extrabold text-xl md:text-3xl tracking-tight text-bone mb-3">
               {c.title}
             </h3>
             <p className="font-mono text-xs md:text-sm text-dim leading-relaxed max-w-xl">{c.body}</p>
@@ -45,7 +51,7 @@ const Manifesto = () => (
               <motion.figure
                 data-hover
                 whileHover={{ rotate: -1.5 }}
-                className="mt-8 w-56 md:w-64 border border-line/15 p-2 bg-ink"
+                className="mt-7 w-56 md:w-64 border border-line/15 p-2 bg-ink"
               >
                 <img
                   src={PROFILE.avatar}
@@ -64,7 +70,7 @@ const Manifesto = () => (
             )}
           </Reveal>
 
-          <Reveal delay={0.18} className={`hidden md:flex md:col-span-3 items-start ${i % 2 ? "md:order-2" : "justify-end"}`}>
+          <Reveal delay={0.14} className="hidden md:flex md:col-span-2 items-start justify-end">
             <span className="font-mono text-[10px] tracking-[0.25em] text-dim [writing-mode:vertical-rl]">
               CHAPTER {c.num} — RAUNAQ ADLAKHA
             </span>
