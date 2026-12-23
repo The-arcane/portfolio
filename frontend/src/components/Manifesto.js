@@ -50,8 +50,8 @@ const Manifesto = () => (
                 <img
                   src={PROFILE.avatar}
                   alt="Raunaq Adlakha — Software Developer and Founder of SparkEdge Innovations"
-                  width="400"
-                  height="400"
+                  width="800"
+                  height="800"
                   loading="lazy"
                   decoding="async"
                   className="w-full aspect-square object-cover grayscale hover:grayscale-0 transition-all duration-700"

@@ -3,7 +3,7 @@ const path = require("path");
 const vm = require("vm");
 
 const ORIGIN = "https://www.raunaqadlakha.com";
-const DEFAULT_IMAGE = `${ORIGIN}/assets/profile-pic.jpeg`;
+const DEFAULT_IMAGE = `${ORIGIN}/assets/profile-photo.jpg`;
 const BUILD_DIR = path.resolve(__dirname, "..", "build");
 const PROJECTS_PATH = path.resolve(__dirname, "..", "src", "data", "projects.js");
 

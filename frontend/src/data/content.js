@@ -10,7 +10,7 @@ export const PROFILE = {
   phoneHref: "tel:+918826907327",
   location: "DELHI, IN — 28.61°N 77.20°E",
   resume: "/assets/Raunaq_Resume.pdf",
-  avatar: "/assets/profile-pic.jpeg",
+  avatar: "/assets/profile-photo.jpg",
   socials: [
     { label: "LINKEDIN", href: "https://www.linkedin.com/in/raunaq-adlakha/" },
     { label: "GITHUB", href: "https://github.com/The-arcane" },

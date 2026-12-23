@@ -6,7 +6,7 @@ const ORIGIN = "https://www.raunaqadlakha.com";
 const DEFAULT_TITLE = "Raunaq Adlakha — Software Developer | Applied AI & Full-Stack Portfolio";
 const DEFAULT_DESC =
   "Portfolio of Raunaq Adlakha — Software Developer, Applied AI & Full-Stack Engineer, and Founder of SparkEdge Innovations in Delhi, India. Explore production web, mobile, and AI automation projects.";
-const DEFAULT_IMAGE = `${ORIGIN}/assets/profile-pic.jpeg`;
+const DEFAULT_IMAGE = `${ORIGIN}/assets/profile-photo.jpg`;
 const INDEX_ROBOTS = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
 
 function setMeta(selector, attrName, attrValue, content) {
