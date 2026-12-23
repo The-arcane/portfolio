@@ -48,7 +48,7 @@ const Experience = () => (
                 <p className="font-mono text-[11px] md:text-xs text-dim mt-1">{x.org}</p>
                 <ul className="mt-4 space-y-2">
                   {x.points.map((p, j) => (
-                    <li key={j} className="font-mono text-[11px] md:text-xs text-bone/60 leading-relaxed flex gap-2">
+                    <li key={j} className="font-mono text-xs md:text-[13px] text-bone/85 leading-relaxed flex gap-2">
                       <span className="text-acid shrink-0">▸</span>
                       {p}
                     </li>

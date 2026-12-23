@@ -124,7 +124,7 @@ const Card = ({ project, index, rail = false }) => {
           {project.tags.map((tag) => (
             <span
               key={tag}
-              className="font-mono text-[9px] md:text-[10px] tracking-widest border border-line/15 text-bone/60 px-2 py-1"
+              className="font-mono text-[9px] md:text-[10px] tracking-widest border border-line/20 text-bone/80 px-2 py-1"
             >
               {tag}
             </span>
